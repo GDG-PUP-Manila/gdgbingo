@@ -255,7 +255,6 @@ meter { display: block; width: 100%; height: 10px; accent-color: var(--green); }
   html { scroll-behavior: smooth; }
   button, .button { transition: background .2s, border-color .2s, box-shadow .2s, translate .2s cubic-bezier(.2,.8,.2,1), scale .2s cubic-bezier(.2,.8,.2,1); }
   .decorations::before { transform: translate3d(var(--grid-parallax-x,0px),var(--grid-parallax-y,0px),0); transition: transform .22s ease-out; }
-  .landing-hero .hero-content { translate: var(--hero-parallax-x,0px) var(--hero-parallax-y,0px); transition: translate .18s cubic-bezier(.2,.8,.2,1); will-change: translate; }
   .shape { animation: bingo-bounce 6s infinite; }
   .shape-yellow { animation-duration: 5.8s; animation-delay: .3s; }
   .shape-red { animation-duration: 6.2s; animation-delay: .5s; }
@@ -270,8 +269,7 @@ meter { display: block; width: 100%; height: 10px; accent-color: var(--green); }
   .preferences[open] form, .skill-grid { animation: bingo-fade-up .25s cubic-bezier(.2,.8,.2,1) backwards; }
   .preferences summary > .icon { transition: transform .2s cubic-bezier(.2,.8,.2,1); }
   .card button.marked:not(:has(.free-label)) { animation: bingo-claim-confirmed .32s cubic-bezier(.2,.8,.2,1); }
-  .process-grid > .panel { transform: perspective(900px) rotateX(var(--pointer-tilt-x,0deg)) rotateY(var(--pointer-tilt-y,0deg)); transform-style: preserve-3d; transition: transform .18s cubic-bezier(.2,.8,.2,1), translate .2s cubic-bezier(.2,.8,.2,1), box-shadow .2s; }
-  .process-grid > .panel.pointer-active { background-image: radial-gradient(circle 180px at var(--pointer-glow-x,50%) var(--pointer-glow-y,50%), #4285f414, transparent 82%); }
+  .process-grid > .panel { transition: translate .2s cubic-bezier(.2,.8,.2,1), box-shadow .2s; }
 }
 @media (prefers-reduced-motion: no-preference) and (hover: hover) and (pointer: fine) {
   button:not(:disabled):not(.utility):hover, .button:hover { translate: 0 -2px; scale: 1.03; }
